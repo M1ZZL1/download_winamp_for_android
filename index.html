@@ -54,29 +54,38 @@
         }
         .btn-blue {
             background-color: #1f6feb;
-            margin-bottom: 0;
         }
         .btn-blue:hover {
             background-color: #388bfd;
         }
+        .btn-purple {
+            background-color: #8957e5;
+            margin-bottom: 0;
+        }
+        .btn-purple:hover {
+            background-color: #a371f7;
+        }
     </style>
 </head>
 <body>
+    <div class="card">
+        <h1>Мои приложения</h1>
+        <div class="info">Android (APK)</div>
 
-<div class="card">
-    <h1>Мои приложения</h1>
-    <div class="info">Android (APK)</div>
-    
-    <!-- Первая кнопка (Winamp) -->
-    <a href="winamp.apk" class="download-btn" download="winamp.apk">
-        Скачать Winamp (для папы)
-    </a>
+        <!-- Первая кнопка (Winamp) -->
+        <a href="winamp.apk" class="download-btn" download="winamp.apk">
+            Скачать Winamp (для папы)
+        </a>
 
-    <!-- Вторая кнопка (app-debug.apk) -->
-    <a href="app-debug.apk" class="download-btn btn-blue" download="app-debug.apk">
-        Скачать app-debug.apk (для Максима)
-    </a>
-</div>
+        <!-- Вторая кнопка (app-debug.apk) -->
+        <a href="app-debug.apk" class="download-btn btn-blue" download="app-debug.apk">
+            Скачать app-debug.apk (для Максима)
+        </a>
 
+        <!-- Третья кнопка (Launcher) -->
+        <a href="launcher.apk" class="download-btn btn-purple" download="launcher.apk">
+            Скачать Launcher
+        </a>
+    </div>
 </body>
 </html>
