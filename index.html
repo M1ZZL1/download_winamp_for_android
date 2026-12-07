@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Скачать Winamp2</title>
+    <title>Скачать приложения</title>
     <style>
         body {
             font-family: system-ui, -apple-system, sans-serif;
@@ -46,22 +46,35 @@
             border-radius: 8px;
             width: 100%;
             box-sizing: border-box;
+            margin-bottom: 12px;
             transition: background-color 0.2s;
         }
         .download-btn:hover {
             background-color: #2ea043;
+        }
+        .btn-blue {
+            background-color: #1f6feb;
+            margin-bottom: 0;
+        }
+        .btn-blue:hover {
+            background-color: #388bfd;
         }
     </style>
 </head>
 <body>
 
 <div class="card">
-    <h1>Winamp2</h1>
-    <div class="info">Версия 1.0 • Android (APK)</div>
+    <h1>Мои приложения</h1>
+    <div class="info">Android (APK)</div>
     
-    <!-- Вставьте сюда скопированную ссылку из GitHub Releases -->
-       <a href="winamp.apk" class="download-btn" download="winamp.apk">
-        Скачать APK
+    <!-- Первая кнопка (Winamp) -->
+    <a href="winamp.apk" class="download-btn" download="winamp.apk">
+        Скачать Winamp
+    </a>
+
+    <!-- Вторая кнопка (app-debug.apk) -->
+    <a href="app-debug.apk" class="download-btn btn-blue" download="app-debug.apk">
+        Скачать app-debug.apk
     </a>
 </div>
 
